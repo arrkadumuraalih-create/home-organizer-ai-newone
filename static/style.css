@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f7f5;
+    color: #26352d;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: #194d3a;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 24px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #b9e5ca;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 45px auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.hero h1 {
+    color: #194d3a;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #65766b;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.form-card,
+.result-card,
+.history-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    margin-bottom: 25px;
+}
+
+.form-card h2,
+.history-card h1,
+.result-card h1 {
+    color: #194d3a;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd8d0;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #32845f;
+}
+
+button,
+.back-button {
+    display: inline-block;
+    background: #26734e;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover,
+.back-button:hover {
+    background: #194d3a;
+}
+
+.result-card h3 {
+    margin-bottom: 15px;
+}
+
+.result-card p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.suggestions {
+    white-space: pre-wrap;
+    line-height: 1.8;
+    margin-top: 15px;
+    padding: 20px;
+    background: #f1f7f2;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.plan-card {
+    border: 1px solid #dce8df;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 25px 0;
+}
+
+.plan-card h2 {
+    color: #26734e;
+    margin-bottom: 15px;
+}
+
+.date {
+    color: #718078;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.delete-button {
+    background: #b43d3d;
+}
+
+.delete-button:hover {
+    background: #8e2525;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #718078;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar a {
+        margin: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .form-card,
+    .result-card,
+    .history-card {
+        padding: 22px;
+    }
+}

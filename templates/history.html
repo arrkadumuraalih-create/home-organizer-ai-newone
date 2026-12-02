@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Plans - Home Organize AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Home Organize AI</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/history">My Plans</a>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="history-card">
+            <h1>My Saved Plans</h1>
+            <p>Your previously generated home organization plans.</p>
+
+            {% if plans %}
+                {% for plan in plans %}
+                    <div class="plan-card">
+                        <h2>{{ plan.room_name }}</h2>
+
+                        <p><strong>Requirements:</strong></p>
+                        <p>{{ plan.requirements }}</p>
+
+                        <p><strong>AI Suggestions:</strong></p>
+                        <div class="suggestions">
+                            {{ plan.ai_suggestions }}
+                        </div>
+
+                        <p class="date">
+                            Created: {{ plan.created_at }}
+                        </p>
+
+                        <form action="{{ url_for('delete', plan_id=plan.id) }}"
+                              method="POST"
+                              onsubmit="return confirm('Delete this plan?');">
+                            <button type="submit" class="delete-button">
+                                Delete Plan
+                            </button>
+                        </form>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No saved plans yet. Create your first plan!</p>
+            {% endif %}
+
+            <a href="/" class="back-button">Create New Plan</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Home Organize AI | Powered by Gemini AI</p>
+    </footer>
+
+</body>
+</html>

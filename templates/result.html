@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Suggestions - Home Organize AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Home Organize AI</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/history">My Plans</a>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="result-card">
+            <h1>Your AI Organization Plan</h1>
+
+            <h3>Selected Room: {{ room_name }}</h3>
+
+            <p><strong>Your Requirements:</strong></p>
+            <p>{{ requirements }}</p>
+
+            <hr>
+
+            <h2>Gemini AI Suggestions</h2>
+
+            <div class="suggestions">
+                {{ suggestions }}
+            </div>
+
+            <a href="/" class="back-button">Create Another Plan</a>
+            <a href="/history" class="back-button">View Saved Plans</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Home Organize AI | Powered by Gemini AI</p>
+    </footer>
+
+</body>
+</html>
